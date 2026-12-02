@@ -408,6 +408,9 @@ def penalty_text(day, users, backup, chat_id):
 
 
 def main():
+    print("Telegram delivery is paused.")
+    return
+
     if datetime.now(timezone.utc) < AUTO_SEND_PAUSED_UNTIL:
         print(f"Scheduled Telegram messages are paused until {AUTO_SEND_PAUSED_UNTIL.isoformat()}.")
         return
