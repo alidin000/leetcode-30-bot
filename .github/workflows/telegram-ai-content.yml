@@ -38,6 +38,8 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           python - <<'PY'
+          print("Telegram delivery is paused.")
+          raise SystemExit(0)
           import html
           import json
           import os
